@@ -1,6 +1,7 @@
 ## Wireshark
 Open the Wireshark using Terminal or Application:
-![348770286-aa21702f-68de-48cb-a942-6f9d9b417ae5](https://github.com/user-attachments/assets/99b26d71-effe-41e0-acc3-9d89d676c03f)
+![wireshack0](https://github.com/user-attachments/assets/83dfb4da-b93b-4dd6-bd98-45ab15bbe0c3)
+
 
 For GUI version please follow the steps:
 

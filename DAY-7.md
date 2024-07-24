@@ -32,7 +32,7 @@
 
 ![7](https://github.com/user-attachments/assets/ecc38281-d007-48be-baad-d981bc7bb0a6)
 
-*  To see DNS in action open web browser in a pc and search deadpool.com 
+*  To see DNS in action open web browser in a pc which you enter the name as ex:"karthi".
 
 ![8](https://github.com/user-attachments/assets/27231b03-c371-4353-ab3b-fc5238ba3190)
 

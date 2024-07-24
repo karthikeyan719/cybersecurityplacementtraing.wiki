@@ -1,4 +1,4 @@
-## PINK CHECK SIMULATION:
+## VIRTUAL SERVER PINK CHECK SIMULATION:
 
 *  open cisco packet tracker and click on logical on upper left conner attach the server'ss (server, switch and 3 system)
 
@@ -16,7 +16,7 @@
 
 ![4](https://github.com/user-attachments/assets/18d4a25a-4c79-4b97-9b91-9d141a3cd3ac)
 
-## DNS HOSTING WITH SERVER SIMULATION:
+## DNS SERVER VIRTUAL SIMULATION:
 
 *  open cisco packet tracker and click on logical on upper left conner and create http server with (2 server, a switch and a system)
 
